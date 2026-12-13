@@ -21,7 +21,8 @@ foreach ($origin in $ApprovedOrigins) {
     $origins += $origin
 }
 
-$source = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'wrangler.toml') -Raw
+$projectRoot = Split-Path -Parent $PSScriptRoot
+$source = Get-Content -LiteralPath (Join-Path $projectRoot 'wrangler.toml') -Raw
 $nameLine = '(?m)^name = "fuse-circuit-multiplayer"'
 if ([regex]::Matches($source, $nameLine).Count -ne 1) {
     throw 'Review the canonical Worker name before preparing production.'
@@ -38,6 +39,6 @@ $originValue = ($origins | Select-Object -Unique) -join ','
 $generated = $source -replace $originLine, ('APPROVED_ORIGINS = "' + $originValue + '"')
 $generated = $generated -replace $routeLine, "workers_dev = true`npreview_urls = false"
 $fileName = if ($DryRunOnly) { 'wrangler.production.dry-run.toml' } else { 'wrangler.production.local.toml' }
-$destination = Join-Path $PSScriptRoot $fileName
+$destination = Join-Path $projectRoot $fileName
 Set-Content -LiteralPath $destination -Value $generated -Encoding utf8NoBOM -NoNewline
 Write-Output $destination

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import WebSocket from "ws";
 import {setTimeout as sleep} from "node:timers/promises";
-import {newRoom,update,simulate,publicState} from "./game.js";
+import {newRoom,update,simulate,publicState} from "../game.js";
 import {connect,group,start,leave} from "./multiplayer.integration.js";
 
 const t=100000;

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {performance} from "node:perf_hooks";
-import {soloTransport} from "./transport.js";
+import {soloTransport} from "../transport.js";
 let clock=0;
 const solo=soloTransport(()=>clock);
 const initial=solo.dispatch({action:"solo",gameMode:"survival",botCount:3,arenaSize:"large",difficulty:"hard"}).state;

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import {soloTransport} from "./transport.js";
-import {newRoom,simulate,update,nextSimulationDeadline} from "./game.js";
+import {soloTransport} from "../transport.js";
+import {newRoom,simulate,update,nextSimulationDeadline} from "../game.js";
 const now=1000000;
 function create(gameMode,options={}) {
   const r=newRoom("online",false,{gameMode,...options});

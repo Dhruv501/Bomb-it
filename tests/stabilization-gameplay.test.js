@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
-import {newRoom,simulate,update,nextSimulationDeadline,publicState} from "./game.js";
-import {maximumRounds} from "./modes.js";
-import {application} from "./api.js";
-import {deltaCodec,reconstruct,stateChanges,stateIdentity} from "./state-sync.js";
+import {newRoom,simulate,update,nextSimulationDeadline,publicState} from "../game.js";
+import {maximumRounds} from "../modes.js";
+import {application} from "../api.js";
+import {deltaCodec,reconstruct,stateChanges,stateIdentity} from "../state-sync.js";
 const t=1000000;
 const presence={trackPresence:false};
 const cmd=(room,action,token="a",at=t)=>update(room,{action,token},at,undefined,presence);

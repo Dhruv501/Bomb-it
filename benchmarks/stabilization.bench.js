@@ -6,8 +6,8 @@ import {join} from "node:path";
 import {tmpdir} from "node:os";
 import {setTimeout as sleep} from "node:timers/promises";
 import {unstable_dev} from "wrangler";
-import {group,start,leave,connect,closeClients,setEndpoint} from "./multiplayer.integration.js";
-import {movementFilter} from "./transport.js";
+import {group,start,leave,connect,closeClients,setEndpoint} from "../tests/multiplayer.integration.js";
+import {movementFilter} from "../transport.js";
 import {instrument} from "./stabilization.instrument.js";
 
 const root=await mkdtemp(join(tmpdir(),"fuse-audit-"));

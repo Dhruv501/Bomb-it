@@ -3,8 +3,8 @@ import {fork} from "node:child_process";
 import {once} from "node:events";
 import {setTimeout as sleep} from "node:timers/promises";
 import {unstable_dev} from "wrangler";
-import {closeClients,group,leave,setEndpoint,start} from "./multiplayer.integration.js";
-import {movementFilter} from "./transport.js";
+import {closeClients,group,leave,setEndpoint,start} from "../tests/multiplayer.integration.js";
+import {movementFilter} from "../transport.js";
 import {mkdtemp,rm} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
@@ -66,7 +66,7 @@ try{
         await sleep(220);
       }
     });
-    child=fork("multiplayer.browser.test.js",[],{windowsHide:true,silent:true,env:{...process.env,
+    child=fork("tests/multiplayer.browser.test.js",[],{windowsHide:true,silent:true,env:{...process.env,
       FUSE_TEST_SHARED_WORKER_PORT:String(worker.port),FUSE_STABILIZATION:"1",FUSE_RENDER_SAMPLES:"1"}});
     child.stderr.pipe(process.stderr);
     let pending="",witness;

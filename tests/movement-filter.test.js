@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import {movementFilter} from "./transport.js";
+import {movementFilter} from "../transport.js";
 
 const filter=movementFilter();
 const state={phase:"playing",startedAt:1,size:5,field:Array(25).fill(0),environment:{}};

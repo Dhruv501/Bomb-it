@@ -42,7 +42,7 @@ Rooms have five minutes of lobby inactivity, two minutes between rounds, a 30-se
 - `npm run test:runtime` runs the existing real Wrangler and SQLite regressions.
 - `npm run test:modes:runtime` checks all new modes over WebSocket, reconnect and territory recovery across a Wrangler restart.
 - Build first, then use `npm run test:browser` for two-client Chrome and backend-independent mobile Solo.
-- `npm run bench:modes` runs 45-second scripted objective room workloads. Run `node modes.bench.js` for a 45-second simulated Solo Survival workload.
+- `npm run bench:modes` runs 45-second scripted objective room workloads. Run `node benchmarks/modes.bench.js` for a 45-second simulated Solo Survival workload.
 
 ## Step 5 benchmark results
 

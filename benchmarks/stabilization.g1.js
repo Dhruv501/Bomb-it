@@ -7,8 +7,8 @@ import { fileURLToPath } from "node:url";
 import { monitorEventLoopDelay,PerformanceObserver,performance } from "node:perf_hooks";
 import { setTimeout as sleep } from "node:timers/promises";
 import assert from "node:assert/strict";
-import { group,start,connect,leave,setEndpoint,closeClients } from "./multiplayer.integration.js";
-import { movementFilter } from "./transport.js";
+import { group,start,connect,leave,setEndpoint,closeClients } from "../tests/multiplayer.integration.js";
+import { movementFilter } from "../transport.js";
 import { latencyProbe } from "./stabilization.latency.js";
 import { instrument } from "./stabilization.instrument.js";
 

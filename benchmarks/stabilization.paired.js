@@ -5,7 +5,7 @@ import {tmpdir} from "node:os";
 import {monitorEventLoopDelay} from "node:perf_hooks";
 import {setTimeout as sleep} from "node:timers/promises";
 import {unstable_dev} from "wrangler";
-import {closeClients,group,leave,setEndpoint,start} from "./multiplayer.integration.js";
+import {closeClients,group,leave,setEndpoint,start} from "../tests/multiplayer.integration.js";
 
 process.env.WRANGLER_SEND_METRICS="false";
 const root=await mkdtemp(join(tmpdir(),"fuse-paired-"));

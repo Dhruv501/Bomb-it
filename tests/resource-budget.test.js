@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {DatabaseSync} from "node:sqlite";
-import {ResourceLedger} from "./resource-ledger.js";
-import {admits,limits,roundHold,utcDay,vector} from "./resource-budget.js";
+import {ResourceLedger} from "../resource-ledger.js";
+import {admits,limits,roundHold,utcDay,vector} from "../resource-budget.js";
 
 const db=new DatabaseSync(":memory:");
 const storage={

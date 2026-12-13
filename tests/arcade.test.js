@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import {generateArena,newRoom,nextSimulationDeadline,powerUps,simulate,update,validArena} from "./game.js";
+import {generateArena,newRoom,nextSimulationDeadline,powerUps,simulate,update,validArena} from "../game.js";
 
 const base=1000000;
 function fixture(settings={}) {

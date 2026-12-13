@@ -1,4 +1,4 @@
-import {reconstruct} from "./state-sync.js";
+import {reconstruct} from "../state-sync.js";
 import assert from "node:assert/strict";
 import {setTimeout as sleep} from "node:timers/promises";
 import WebSocket from "ws";

@@ -18,17 +18,15 @@ The host can apply the existing mode, team, arena and bot settings. Ready and Re
 
 ## Local verification
 
-Use the pinned baseline workflow in local stabilization review and Node 24. Keep tests local.
+Run these checks from the repository root with Node 24.
 
 ```powershell
 npm run build
 npm test
-node online.test.js
+node tests/online.test.js
 $env:FUSE_ONLINE_MVP = '1'
 npm run test:browser
 Remove-Item Env:FUSE_ONLINE_MVP
-./stabilization.g2.run.ps1 -RuntimeManifest audit-results/6-runtime-sha256.json -Prefix 6-rerun -RepeatRooms 4 -RepeatCount 1
-./stabilization.g2.run.ps1 -RuntimeManifest audit-results/6-runtime-sha256.json -Prefix 6-rerun -RenderRooms 4
 ```
 
 The capacity tape preserves the established two four-human Classic and two two-human/two-bot Deathmatch workload. The benchmark and rendering witness are separate from the directory and Quick Play integration probes. These are shared-host local measurements. The approved pilot envelope and the production verification gates remain as documented at Step 5.5H.

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
-import {newRoom,simulate,update,publicState} from "./game.js";
-import {decode} from "./protocol.js";
-import {ruleIds} from "./modes.js";
-import {deltaCodec,reconstruct,stateChanges,stateIdentity} from "./state-sync.js";
+import {newRoom,simulate,update,publicState} from "../game.js";
+import {decode} from "../protocol.js";
+import {ruleIds} from "../modes.js";
+import {deltaCodec,reconstruct,stateChanges,stateIdentity} from "../state-sync.js";
 
 const snapshot=room=>{
   const {now,you,...state}=publicState(room,undefined,0);

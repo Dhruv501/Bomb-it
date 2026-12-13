@@ -121,7 +121,7 @@ if(!process.argv.includes("--matrix-only")){
 const extended=process.argv.includes("--extend-unfinished");
 const expanded=process.argv.includes("--expanded");
 const bounded=expanded || process.argv.includes("--bounded");
-const original=extended ? new Map(readFileSync(new URL("./audit-results/simulations.jsonl",import.meta.url),"utf8")
+const original=extended ? new Map(readFileSync(new URL("../audit-results/simulations.jsonl",import.meta.url),"utf8")
   .trim().split(/\r?\n/).map(line=>JSON.parse(line)).filter(row=>row.event==="audit_sim" && !row.complete)
   .map(row=>[row.seed,row])) : null;
 const difficulties=["easy","medium","hard"];

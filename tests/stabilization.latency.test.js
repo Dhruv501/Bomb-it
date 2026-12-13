@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { once } from "node:events";
 import { setTimeout as wait } from "node:timers/promises";
 import WebSocket,{WebSocketServer} from "ws";
-import { latencyProbe,percentile } from "./stabilization.latency.js";
+import { latencyProbe,percentile } from "../benchmarks/stabilization.latency.js";
 
 const server=new WebSocketServer({host:"127.0.0.1",port:0});
 await once(server,"listening");

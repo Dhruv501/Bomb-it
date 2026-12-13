@@ -6,7 +6,7 @@ import {once} from "node:events";
 import {DatabaseSync} from "node:sqlite";
 import {setTimeout as sleep} from "node:timers/promises";
 import {unstable_dev} from "wrangler";
-import {group,start,connect,leave,closeClients,setEndpoint} from "./multiplayer.integration.js";
+import {group,start,connect,leave,closeClients,setEndpoint} from "../tests/multiplayer.integration.js";
 
 process.env.WRANGLER_SEND_METRICS="false";
 process.env.FUSE_CODEC="delta1";

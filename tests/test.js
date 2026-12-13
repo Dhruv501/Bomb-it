@@ -1,13 +1,13 @@
 import assert from "node:assert/strict";
 import http from "node:http";
 import {once} from "node:events";
-import {listen} from "./local.js";
-import {newRoom,update,publicState,generateArena,validArena} from "./game.js";
+import {listen} from "../local.js";
+import {newRoom,update,publicState,generateArena,validArena} from "../game.js";
 
 import {mkdtempSync,readdirSync,unlinkSync,rmdirSync} from "node:fs";
 import {join} from "node:path";
 import {tmpdir} from "node:os";
-import {roomStore} from "./storage.js";
+import {roomStore} from "../storage.js";
 const directory=mkdtempSync(join(tmpdir(),"fuse-test-"));
 let now = 100000;
 const server = listen(0,"127.0.0.1",()=>now,directory);

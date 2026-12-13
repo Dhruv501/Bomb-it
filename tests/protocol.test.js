@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import {decode} from "./protocol.js";
-import {newRoom,nextSimulationDeadline,simulate,update} from "./game.js";
+import {decode} from "../protocol.js";
+import {newRoom,nextSimulationDeadline,simulate,update} from "../game.js";
 
 const message=value=>JSON.stringify({v:1,...value});
 assert.deepEqual(decode(message({type:"command",action:"bomb",id:1,token:"fake",x:99})),

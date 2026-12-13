@@ -1,7 +1,7 @@
 import {deliveryRegression,replayRegression,seriesRuntimeRegression} from "./correctness.test.js";
 import WebSocket,{WebSocketServer} from "ws";
 import {once} from "node:events";
-import {reconstruct} from "./state-sync.js";
+import {reconstruct} from "../state-sync.js";
 import assert from "node:assert/strict";
 import {copyFile, mkdir, mkdtemp, readdir, rm} from "node:fs/promises";
 import {tmpdir} from "node:os";

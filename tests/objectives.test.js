@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import {newRoom,simulate,update} from "./game.js";
-import * as modes from "./modes.js";
+import {newRoom,simulate,update} from "../game.js";
+import * as modes from "../modes.js";
 const t=1000000;
 const game=process.argv[2];
 const r=newRoom("online",false,{gameMode:game});

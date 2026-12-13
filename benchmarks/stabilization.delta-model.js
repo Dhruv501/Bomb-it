@@ -1,4 +1,4 @@
-import {newRoom,simulate,update,publicState} from "./game.js";
+import {newRoom,simulate,update,publicState} from "../game.js";
 let rng=5501;
 Math.random=()=>((rng=(Math.imul(rng,1664525)+1013904223)>>>0)/4294967296);
 const game=newRoom("online",false,{gameMode:"tiles",arenaSize:"large",arena:0,humanSlots:4});

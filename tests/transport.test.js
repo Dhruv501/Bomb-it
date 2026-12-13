@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import {httpTransport, soloTransport} from "./transport.js";
+import {httpTransport, soloTransport} from "../transport.js";
 
 let requests=0;
 const http=httpTransport(async (url, options)=>{
