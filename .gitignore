@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.rooms/
+.wrangler/
+audit-results/
+*.log
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+wrangler.production.local.toml
+wrangler.production.dry-run.toml
+.openai/

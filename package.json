@@ -1,0 +1,24 @@
+{
+  "name": "fuse-circuit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node local.js",
+    "test": "node test.js && node transport.test.js && node movement-filter.test.js && node protocol.test.js && node state-sync.test.js && node stabilization-gameplay.test.js && node arcade.test.js && node modes.test.js deathmatch && node objectives.test.js coins && node objectives.test.js tiles && node objectives.test.js hill && node objectives.test.js survival && node objectives.test.js ctf && node correctness.test.js --roster",
+    "build": "node build.js",
+    "dev:multiplayer": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "test:multiplayer": "node multiplayer.integration.js",
+    "bench:multiplayer": "node multiplayer.runtime.test.js --benchmark",
+    "test:runtime": "node multiplayer.runtime.test.js",
+    "test:modes:runtime":"node multiplayer.runtime.test.js --modes",
+    "bench:modes":"node multiplayer.runtime.test.js --modes-benchmark",
+    "test:delta": "node state-sync.test.js && node stabilization-gameplay.test.js && node multiplayer.runtime.test.js --delta-regression",
+    "test:persistence": "node persistence-crash.test.js",
+    "test:budgets": "node resource-budget.test.js && node multiplayer.runtime.test.js --resource-budget && node multiplayer.runtime.test.js --resource-unavailable && node multiplayer.runtime.test.js --resource-completed",
+    "test:browser": "node multiplayer.browser.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "4.168.0",
+    "ws": "8.21.0"
+  }
+}
